@@ -1,0 +1,1 @@
+[![CI](https://github.com/lokera666/octocat.github.io/actions/workflows/main.yml/badge.svg)](https://github.com/lokera666/octocat.github.io/actions/workflows/main.yml)
